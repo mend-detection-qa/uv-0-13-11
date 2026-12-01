@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-01T00:00:00+00:00",
+  "packages": {
+    "certifi": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2024.12.14"
+    },
+    "charset-normalizer": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "3.4.0"
+    },
+    "idna": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "3.10"
+    },
+    "packaging": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "24.2"
+    },
+    "requests": {
+      "dependencies": [
+        "certifi",
+        "charset-normalizer",
+        "idna",
+        "urllib3"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2.32.3"
+    },
+    "urllib3": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "marker": null,
+      "optional": false,
+      "source": "registry",
+      "source_detail": {
+        "url": "https://pypi.org/simple"
+      },
+      "version": "2.2.3"
+    }
+  },
+  "pm": "uv",
+  "pm_version_tested": "0.4",
+  "pm_version_under_test": "0.13.11",
+  "project_metadata": {
+    "extras": {},
+    "groups": ["main"],
+    "optional_groups": [],
+    "python_constraint": ">=3.11"
+  },
+  "root": {
+    "dependencies": [
+      "packaging",
+      "requests"
+    ],
+    "name": "wildcard-preview-probe",
+    "version": "0.1.0"
+  },
+  "schema_version": "1.2",
+  "source_file": "/opt/qa-detection-agents/output/_call-832e71a95136/uv/wildcard-constraints-preview-20261201-000000/pyproject.toml",
+  "warnings": [
+    "requests==2.* resolved to 2.32.3 via uv.lock pin; Mend's pip-based detection path resolves wildcard specifiers at scan-time and may select a different patch version rather than honouring the uv.lock pin.",
+    "packaging==24.* resolved to 24.2 via uv.lock pin; Mend's pip-based detection path resolves wildcard specifiers at scan-time and may select a different patch version rather than honouring the uv.lock pin.",
+    "[tool.uv] preview=true (uv 0.13.11) writes preview-schema metadata into uv.lock; a uv instance without preview enabled will refuse to load this lockfile."
+  ]
+}
