@@ -1,0 +1,20 @@
+[project]
+name = "wildcard-preview-probe"
+version = "0.1.0"
+description = "Probe: uv 0.13.11 wildcard version constraints with preview lockfile schema"
+requires-python = ">=3.11"
+dependencies = [
+    "requests==2.*",
+    "packaging==24.*",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+# preview = true causes uv to record preview-feature metadata in uv.lock.
+# A lock file written with preview=true is not loadable by a uv instance
+# that does NOT have preview enabled.  This is the lockfile_format /
+# preview-flag interplay introduced in uv 0.13.11.
+preview = true
